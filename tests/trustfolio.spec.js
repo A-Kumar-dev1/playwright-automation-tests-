@@ -8,7 +8,7 @@ test.describe('Log In Page Test', () => {
     test ('Sign in', async ({page}) =>{
         await expect(page.getByRole('heading', {name: 'Sign In'})).toBeVisible();
         await page.getByLabel('Email').fill('hclayushkum@gmail.com');
-        await page.getByLabel('Password').fill('@SOny9934395689');
+        await page.getByLabel('Password').fill('@1234567890');
         await page.getByRole('button', {name: 'Sign In'}).click();
         await expect(page).toHaveURL('https://trustfolio-m26l.vercel.app/dashboard');
     });
